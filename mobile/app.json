@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "NodirTarix CRM",
+    "slug": "nodirtarix-crm",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-secure-store", "expo-local-authentication", "expo-notifications"],
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}

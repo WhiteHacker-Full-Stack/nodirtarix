@@ -1,0 +1,14 @@
+.git
+.agents
+.codex
+**/__pycache__
+**/*.pyc
+**/.DS_Store
+**/node_modules
+**/dist
+**/build
+backend/media
+backend/staticfiles
+backend/logs
+mobile/.expo
+*.log
